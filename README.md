@@ -29,6 +29,7 @@
 **Herramientas y sistemas**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode,eclipse,nodejs,linux,ubuntu,windows" alt="Herramientas" />
+
 ## Proyectos
 
 | Proyecto | Descripción | Tecnologías |
