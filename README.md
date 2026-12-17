@@ -25,6 +25,8 @@
 **Bases de datos**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" alt="Bases de datos" />
+<br>
+<img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL Developer" />
 
 **Herramientas y sistemas**
 
