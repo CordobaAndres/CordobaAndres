@@ -3,21 +3,17 @@
   <h3>Estudiante de Desarrollo de Aplicaciones Web (DAW)</h3>
 
   <p>
-    <a href="mailto:acordobahuerta@gmail.com">
       <img src="https://skillicons.dev/icons?i=gmail" alt="Email" />
     </a>
     <a href="https://www.linkedin.com/in/andrescordobahuerta" target="_blank">
       <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
     </a>
-  </p>
-  <p>📫 <code>acordobahuerta@gmail.com</code></p>
 </div>
 
 ## Sobre mí
 
 - Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** y me apasiona crear software útil.
 - Me muevo entre el desarrollo backend, las bases de datos y la web.
-- Busco seguir aprendiendo con proyectos reales y, si surge, hacer prácticas.
 - Abierto a colaborar en proyectos de desarrollo de software.
 
 ## Tecnologías
