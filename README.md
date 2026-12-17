@@ -18,10 +18,17 @@
 
 ## Tecnologías
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,mysql,git,github,linux,windows,vscode" alt="Tecnologías" />
-</p>
+**Lenguajes y web**
 
+<img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,bash" alt="Lenguajes" />
+
+**Bases de datos**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" alt="Bases de datos" />
+
+**Herramientas y sistemas**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode,eclipse,nodejs,linux,ubuntu,windows" alt="Herramientas" />
 ## Proyectos
 
 | Proyecto | Descripción | Tecnologías |
