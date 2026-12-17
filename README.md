@@ -25,6 +25,7 @@
 **Bases de datos**
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" alt="Bases de datos" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle SQL Developer" title="Oracle SQL Developer" width="48" height="48" />
+
 **Herramientas y sistemas**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode,eclipse,nodejs,linux,ubuntu,windows" alt="Herramientas" />
